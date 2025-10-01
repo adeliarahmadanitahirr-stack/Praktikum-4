@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Mahasiswa</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+  body {
+    background-color: #f5f5f5; /* abu lembut */
+    font-family: 'Poppins', sans-serif;
+  }
+  .navbar {
+    background-color: #800000 !important; /* maroon */
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+  }
+  h2, .navbar-brand {
+    color: #800000 !important; /* teks maroon */
+  }
+  .card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+  }
+  .card-body {
+    background: #fffaf0; /* putih krem lembut */
+    border-radius: 12px;
+  }
+  .table thead {
+    background-color: #800000; /* maroon */
+    color: #fff; /* teks putih */
+  }
+  .table {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  .btn-outline-primary {
+    border-color: #800000;
+    color: #800000;
+    transition: all 0.3s ease;
+  }
+  .btn-outline-primary:hover {
+    background-color: #800000;
+    color: white;
+  }
+  .btn-outline-success {
+    border-color: #a83232; /* maroon muda */
+    color: #a83232;
+    transition: all 0.3s ease;
+  }
+  .btn-outline-success:hover {
+    background-color: #a83232;
+    color: white;
+  }
+  footer {
+    background-color: #800000; /* maroon */
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    border-radius: 10px 10px 0 0;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">HOME</a>
+    </div>
+  </nav>
+
+  <div class="container my-5">
+
+    <!-- Profil Jurusan -->
+    <div class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="card-title text-center mb-3">Jurusan Teknik Informatika dan Komputer</h2>
+        <p class="card-text text-justify">
+          Jurusan Teknik Informatika dan Komputer (JTIK) merupakan salah satu program studi yang fokus pada pengembangan ilmu komputer, teknologi informasi, dan sistem komputer. 
+          Jurusan ini menaungi dua program studi, yaitu Pendidikan Teknik Informatika dan Komputer (PTIK) dan Teknik Komputer (TEKOM) 
+          yang awalnya berada di bawah Jurusan Elektro Fakultas Teknik. Kedua program studi ini kemudian digabung dalam satu jurusan baru bernama JTIK, 
+          dengan tujuan memperkuat pengelolaan akademik, penelitian, serta pengembangan ilmu komputer.
+        </p>
+      </div>
+    </div>
+
+    <!-- About Me -->
+    <div class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="card-title">About Me</h2>
+        <p>Adapula info tentang saya yang bisa diakses pada link berikut: 
+          <a href="artikel.html" class="btn btn-sm btn-outline-primary">About Me</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Pendidikan -->
+    <div class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="card-title">Pendidikan</h2>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">TK - TK Pertiwi Mampu</li>
+          <li class="list-group-item">SD - SD 129 Bunu</li>
+          <li class="list-group-item">SMP - SMP Negeri 1 Anggeraja</li>
+          <li class="list-group-item">SMK - SMA Negeri 1 Enrekang</li>
+          <li class="list-group-item">S1 - S1 Teknik Informatika</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Jadwal Kuliah -->
+    <div class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="card-title">Jadwal Kuliah</h2>
+        <div class="table-responsive">
+          <table class="table table-bordered table-striped">
+            <thead class="text-center">
+              <tr>
+                <th>Hari</th>
+                <th>Waktu</th>
+                <th>Mata Kuliah</th>
+                <th>Ruangan</th>
+                <th>Dosen Pengampu</th>
+                <th>Dosen Mitra</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Senin</td>
+                <td>07.30-10.05</td>
+                <td>Keamanan Komputer (3 SKS)</td>
+                <td>C2-P4</td>
+                <td>Fadhilirrahman Baso, S.Pd., M.Pd.</td>
+                <td>Aulyah Zakilah Ifani, M.Kom.</td>
+              </tr>
+              <tr>
+                <td>Senin</td>
+                <td>16.00-17.30</td>
+                <td>Profesi Kependidikan (2 SKS)</td>
+                <td>AE 107</td>
+                <td>Prof. Dr. H. Syahrul, M.Pd.</td>
+                <td>Mardiana, S.Pd., M.Pd.</td>
+              </tr>
+              <!-- dst sama seperti punyamu -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Buku Tamu -->
+    <div class="card shadow-sm mb-4">
+      <div class="card-body">
+        <h2 class="card-title">Buku Tamu</h2>
+        <p>Silakan klik link berikut untuk mengakses buku tamu: 
+          <a href="buku_tamu.html" class="btn btn-sm btn-outline-success">Buku Tamu</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Adelia Rahmadani Tahir | Blog Pribadi - Tema Maroon Premium
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
